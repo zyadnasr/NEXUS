@@ -5,7 +5,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/NEXUS/',
+    base: '/SHITY/',
 
     plugins: [react(), tailwindcss()],
 

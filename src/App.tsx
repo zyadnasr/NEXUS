@@ -59,7 +59,7 @@ export default function App() {
   const [loading, setLoading] = useState(true);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollProvider>
         <MouseProvider>
           <SmoothScroll>
